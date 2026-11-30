@@ -1,11 +1,11 @@
-timestamp: 2026-11-30T15:57:14Z
+timestamp: 2026-11-30T16:01:45Z
 networks:
   mainnet:
     current:
       version: "0.10.2"
       since: 2026-11-30
     svs-on-current:
-      count: 6
+      count: 7
       of: 13
     minimum: "0.8"
     next:
@@ -125,7 +125,7 @@ networks:
             url: "https://sequencer-5.sv-1.global.canton.network.orb1lp.mpch.io"
             role: legacy
       - name: "Proof-Group-1"
-        version: "0.10.1"
+        version: "0.10.2"
         scan: "https://scan.sv-1.global.canton.network.proofgroup.xyz"
         sequencers:
           - serial: 7
