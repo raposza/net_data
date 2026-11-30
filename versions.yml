@@ -1,4 +1,4 @@
-timestamp: 2026-11-30T13:00:10Z
+timestamp: 2026-11-30T15:12:34Z
 networks:
   mainnet:
     current:
@@ -159,7 +159,7 @@ networks:
       version: "0.10.3"
       since: 2026-11-30
     svs-on-current:
-      count: 3
+      count: 4
       of: 13
     minimum: "0.8"
     next:
@@ -261,7 +261,7 @@ networks:
             url: "https://sequencer-3.sv-1.test.global.canton.network.sync.global"
             role: legacy
       - name: "Liberty-City-Ventures-1"
-        version: "0.10.2"
+        version: "0.10.3"
         scan: "https://scan.sv-1.test.global.canton.network.lcv.mpch.io"
         sequencers:
           - serial: 5
