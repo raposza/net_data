@@ -1,4 +1,4 @@
-timestamp: 2026-11-30T10:48:07Z
+timestamp: 2026-11-30T11:57:28Z
 networks:
   mainnet:
     current:
@@ -441,6 +441,9 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.fivenorth.io"
             role: null
+          - serial: 7
+            url: "https://sequencer-7.sv-1.dev.global.canton.network.fivenorth.io"
+            role: legacy
       - name: "Global-Synchronizer-Foundation"
         version: "0.10.3"
         scan: "https://scan.sv-1.dev.global.canton.network.sync.global"
