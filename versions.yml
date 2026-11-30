@@ -1,4 +1,4 @@
-timestamp: 2026-11-30T23:06:49Z
+timestamp: 2026-11-30T23:12:27Z
 networks:
   mainnet:
     current:
@@ -388,9 +388,6 @@ networks:
             role: legacy
           - serial: 6
             url: "https://sequencer-6.sv-2.dev.global.canton.network.cumberland.io"
-            role: legacy
-          - serial: 5
-            url: "https://sequencer-5.sv-2.dev.global.canton.network.cumberland.io"
             role: legacy
       - name: "DA-Helm-Test-Node"
         version: "0.10.4"
