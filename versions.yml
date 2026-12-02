@@ -1,4 +1,4 @@
-timestamp: 2026-12-02T04:29:56Z
+timestamp: 2026-12-02T06:52:32Z
 networks:
   mainnet:
     current:
@@ -497,9 +497,6 @@ networks:
             role: null
           - serial: 7
             url: "https://sequencer-7.sv.dev.global.canton.network.sv-nodeops.com"
-            role: legacy
-          - serial: 6
-            url: "https://sequencer-6.sv.dev.global.canton.network.sv-nodeops.com"
             role: legacy
       - name: "Tradeweb-Markets-1"
         version: "0.10.3"
