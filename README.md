@@ -33,7 +33,7 @@ document states.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | DevNet | 0.10.4 | 11 / 14 | 2026-11-30 | 0.8 | 0.11.0 | 2026-12-07 | 0.10.4 |
 | TestNet | 0.10.3 | 10 / 13 | 2026-11-30 | 0.8 | 0.10.4 | 2026-12-07 | 0.10.3 |
-| MainNet | 0.10.2 | 10 / 13 | 2026-11-30 | 0.8 | 0.10.3 | 2026-12-07 | 0.10.1 |
+| MainNet | 0.10.2 | 10 / 13 | 2026-11-30 | 0.8 | 0.10.3 | 2026-12-07 | 0.10.2 |
 
 ## Super Validators
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-02T00:09:58Z.
+Values as of 2026-12-02T00:14:28Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
