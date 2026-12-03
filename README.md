@@ -31,7 +31,7 @@ document states.
 
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DevNet | 0.10.4 | 14 / 14 | 2026-11-30 | 0.8 | 0.11.0 | 2026-12-07 | 0.10.4 |
+| DevNet | 0.10.4 | 14 / 14 | 2026-11-30 | 0.8 | 0.11.0 | 2026-12-07 | 0.10.5 |
 | TestNet | 0.10.3 | 13 / 13 | 2026-11-30 | 0.8 | 0.10.4 | 2026-12-07 | 0.10.3 |
 | MainNet | 0.10.2 | 10 / 13 | 2026-11-30 | 0.8 | 0.10.3 | 2026-12-07 | 0.10.4 |
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-03T18:45:20Z.
+Values as of 2026-12-03T19:36:15Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
