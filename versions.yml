@@ -1,4 +1,4 @@
-timestamp: 2026-12-03T17:49:55Z
+timestamp: 2026-12-03T18:45:20Z
 networks:
   mainnet:
     current:
@@ -19,7 +19,7 @@ networks:
     legacy: "0.9.3"
     super-validators:
       - name: "C7-Technology-Services-Limited"
-        version: "0.10.1"
+        version: "0.10.4"
         scan: "https://scan.sv-1.global.canton.network.c7.digital"
         sequencers:
           - serial: 7

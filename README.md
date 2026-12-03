@@ -87,11 +87,11 @@ legacy, and one above it successor.
 
 ### MainNet
 
-13 nodes, serial 7: 10 on 0.10.2, 2 on 0.10.1, 1 on 0.10.4.
+13 nodes, serial 7: 10 on 0.10.2, 2 on 0.10.4, 1 on 0.10.1.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
-| C7-Technology-Services-Limited | 0.10.1 | scan.sv-1.global.canton.network.c7.digital | 7: sequencer-7.sv-1.global.canton.network.c7.digital<br>6: sequencer-6.sv-1.global.canton.network.c7.digital *(legacy)* |
+| C7-Technology-Services-Limited | 0.10.4 | scan.sv-1.global.canton.network.c7.digital | 7: sequencer-7.sv-1.global.canton.network.c7.digital<br>6: sequencer-6.sv-1.global.canton.network.c7.digital *(legacy)* |
 | Cumberland-1 | 0.10.2 | scan.sv-1.global.canton.network.cumberland.io | 7: sequencer-7.sv-1.global.canton.network.cumberland.io<br>6: sequencer-6.sv-1.global.canton.network.cumberland.io *(legacy)* |
 | Cumberland-2 | 0.10.2 | scan.sv-2.global.canton.network.cumberland.io | 7: sequencer-7.sv-2.global.canton.network.cumberland.io<br>6: sequencer-6.sv-2.global.canton.network.cumberland.io *(legacy)* |
 | Digital-Asset-1 | 0.10.2 | scan.sv-1.global.canton.network.digitalasset.com | 7: sequencer-7.sv-1.global.canton.network.digitalasset.com<br>6: sequencer-6.sv-1.global.canton.network.digitalasset.com *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-03T17:49:55Z.
+Values as of 2026-12-03T18:45:20Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
