@@ -1,4 +1,4 @@
-timestamp: 2026-12-03T14:23:35Z
+timestamp: 2026-12-03T15:20:08Z
 networks:
   mainnet:
     current:
@@ -159,7 +159,7 @@ networks:
       version: "0.10.3"
       since: 2026-11-30
     svs-on-current:
-      count: 11
+      count: 12
       of: 13
     minimum: "0.8"
     next:
@@ -323,7 +323,7 @@ networks:
             url: "https://sequencer-3.sv.test.global.canton.network.sv-nodeops.com"
             role: legacy
       - name: "Tradeweb-Markets-1"
-        version: "0.10.2"
+        version: "0.10.3"
         scan: "https://scan.sv.test.global.canton.network.tradeweb.com"
         sequencers:
           - serial: 5
