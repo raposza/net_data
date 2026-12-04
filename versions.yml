@@ -1,4 +1,4 @@
-timestamp: 2026-12-04T16:45:39Z
+timestamp: 2026-12-04T16:49:10Z
 networks:
   mainnet:
     current:
@@ -9,7 +9,7 @@ networks:
       of: 13
     minimum: "0.8"
     next:
-      version: "0.10.3"
+      version: "0.10.5"
       date: 2026-12-07
       status: CONFIRMED
     reported: "0.10.5"
@@ -163,7 +163,7 @@ networks:
       of: 13
     minimum: "0.8"
     next:
-      version: "0.10.4"
+      version: "0.10.5"
       date: 2026-12-07
       status: CONFIRMED
     reported: "0.10.5"
