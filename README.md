@@ -31,7 +31,7 @@ document states.
 
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DevNet | 0.10.4 | 5 / 14 | 2026-11-30 | 0.8 | 0.11.0 | 2026-12-07 | 0.10.5 |
+| DevNet | 0.10.4 | 4 / 14 | 2026-11-30 | 0.8 | 0.11.0 | 2026-12-07 | 0.10.5 |
 | TestNet | 0.10.3 | 6 / 13 | 2026-11-30 | 0.8 | 0.10.4 | 2026-12-07 | 0.10.3 |
 | MainNet | 0.10.2 | 4 / 13 | 2026-11-30 | 0.8 | 0.10.3 | 2026-12-07 | 0.10.4 |
 
@@ -46,7 +46,7 @@ legacy, and one above it successor.
 
 ### DevNet
 
-14 nodes, serial 8: 9 on 0.10.5, 5 on 0.10.4.
+14 nodes, serial 8: 10 on 0.10.5, 4 on 0.10.4.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ legacy, and one above it successor.
 | Five-North-1 | 0.10.5 | scan.sv-1.dev.global.canton.network.fivenorth.io | 8: sequencer-8.sv-1.dev.global.canton.network.fivenorth.io<br>7: sequencer-7.sv-1.dev.global.canton.network.fivenorth.io *(legacy)* |
 | Global-Synchronizer-Foundation | 0.10.5 | scan.sv-1.dev.global.canton.network.sync.global | 8: sequencer-8.sv-1.dev.global.canton.network.sync.global<br>7: sequencer-7.sv-1.dev.global.canton.network.sync.global *(legacy)* |
 | Liberty-City-Ventures-1 | 0.10.4 | scan.sv-1.dev.global.canton.network.lcv.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.lcv.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.lcv.mpch.io *(legacy)*<br>6: sequencer-6.sv-1.dev.global.canton.network.lcv.mpch.io *(legacy)* |
-| MPC-Holding-Inc | 0.10.4 | scan.sv-1.dev.global.canton.network.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.mpch.io *(legacy)*<br>6: sequencer-6.sv-1.dev.global.canton.network.mpch.io *(legacy)* |
+| MPC-Holding-Inc | 0.10.5 | scan.sv-1.dev.global.canton.network.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.mpch.io *(legacy)*<br>6: sequencer-6.sv-1.dev.global.canton.network.mpch.io *(legacy)* |
 | Orb-1-LP-1 | 0.10.4 | scan.sv-1.dev.global.canton.network.orb1lp.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)*<br>6: sequencer-6.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)* |
 | Proof-Group-1 | 0.10.5 | scan.sv-1.dev.global.canton.network.proofgroup.xyz | 8: sequencer-8.sv-1.dev.global.canton.network.proofgroup.xyz<br>7: sequencer-7.sv-1.dev.global.canton.network.proofgroup.xyz *(legacy)* |
 | SV-Nodeops-Limited | 0.10.5 | scan.sv.dev.global.canton.network.sv-nodeops.com | 8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-04T14:08:30Z.
+Values as of 2026-12-04T14:13:03Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
