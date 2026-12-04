@@ -1,4 +1,4 @@
-timestamp: 2026-12-04T15:16:02Z
+timestamp: 2026-12-04T15:32:48Z
 networks:
   mainnet:
     current:
@@ -166,7 +166,7 @@ networks:
       version: "0.10.4"
       date: 2026-12-07
       status: CONFIRMED
-    reported: "0.10.4"
+    reported: "0.10.5"
     migration-id: 1
     serial-id: 5
     successor: null
