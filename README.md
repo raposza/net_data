@@ -33,7 +33,7 @@ document states.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | DevNet | 0.10.4 | 8 / 14 | 2026-11-30 | 0.8 | 0.11.0 | 2026-12-07 | 0.10.5 |
 | TestNet | 0.10.3 | 12 / 13 | 2026-11-30 | 0.8 | 0.10.4 | 2026-12-07 | 0.10.3 |
-| MainNet | 0.10.2 | 10 / 13 | 2026-11-30 | 0.8 | 0.10.3 | 2026-12-07 | 0.10.4 |
+| MainNet | 0.10.2 | 9 / 13 | 2026-11-30 | 0.8 | 0.10.3 | 2026-12-07 | 0.10.4 |
 
 ## Super Validators
 
@@ -87,7 +87,7 @@ legacy, and one above it successor.
 
 ### MainNet
 
-13 nodes, serial 7: 10 on 0.10.2, 2 on 0.10.4, 1 on 0.10.1.
+13 nodes, serial 7: 9 on 0.10.2, 2 on 0.10.4, 1 on 0.10.3, 1 on 0.10.1.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
@@ -96,7 +96,7 @@ legacy, and one above it successor.
 | Cumberland-2 | 0.10.2 | scan.sv-2.global.canton.network.cumberland.io | 7: sequencer-7.sv-2.global.canton.network.cumberland.io<br>6: sequencer-6.sv-2.global.canton.network.cumberland.io *(legacy)* |
 | Digital-Asset-1 | 0.10.2 | scan.sv-1.global.canton.network.digitalasset.com | 7: sequencer-7.sv-1.global.canton.network.digitalasset.com<br>6: sequencer-6.sv-1.global.canton.network.digitalasset.com *(legacy)* |
 | Digital-Asset-2 | 0.10.2 | scan.sv-2.global.canton.network.digitalasset.com | 7: sequencer-7.sv-2.global.canton.network.digitalasset.com<br>6: sequencer-6.sv-2.global.canton.network.digitalasset.com *(legacy)* |
-| Five-North-1 | 0.10.2 | scan.sv-1.global.canton.network.fivenorth.io | 7: sequencer-7.sv-1.global.canton.network.fivenorth.io<br>6: sequencer-6.sv-1.global.canton.network.fivenorth.io *(legacy)* |
+| Five-North-1 | 0.10.3 | scan.sv-1.global.canton.network.fivenorth.io | 7: sequencer-7.sv-1.global.canton.network.fivenorth.io<br>6: sequencer-6.sv-1.global.canton.network.fivenorth.io *(legacy)* |
 | Global-Synchronizer-Foundation | 0.10.4 | scan.sv-1.global.canton.network.sync.global | 7: sequencer-7.sv-1.global.canton.network.sync.global<br>6: sequencer-6.sv-1.global.canton.network.sync.global *(legacy)* |
 | Liberty-City-Ventures-1 | 0.10.2 | scan.sv-1.global.canton.network.lcv.mpch.io | 7: sequencer-7.sv-1.global.canton.network.lcv.mpch.io<br>6: sequencer-6.sv-1.global.canton.network.lcv.mpch.io *(legacy)*<br>5: sequencer-5.sv-1.global.canton.network.lcv.mpch.io *(legacy)* |
 | MPC-Holding-Inc | 0.10.2 | scan.sv-1.global.canton.network.mpch.io | 7: sequencer-7.sv-1.global.canton.network.mpch.io<br>6: sequencer-6.sv-1.global.canton.network.mpch.io *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-04T12:20:52Z.
+Values as of 2026-12-04T12:22:00Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
