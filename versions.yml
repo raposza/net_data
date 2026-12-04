@@ -1,4 +1,4 @@
-timestamp: 2026-12-04T11:59:38Z
+timestamp: 2026-12-04T12:10:48Z
 networks:
   mainnet:
     current:
@@ -238,7 +238,7 @@ networks:
             url: "https://sequencer-3.sv-2.test.global.canton.network.digitalasset.com"
             role: legacy
       - name: "Five-North-1"
-        version: "0.10.4"
+        version: "0.10.5"
         scan: "https://scan.sv-1.test.global.canton.network.fivenorth.io"
         sequencers:
           - serial: 5
