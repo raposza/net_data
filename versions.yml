@@ -1,4 +1,4 @@
-timestamp: 2026-12-04T14:47:53Z
+timestamp: 2026-12-04T14:57:58Z
 networks:
   mainnet:
     current:
@@ -337,7 +337,7 @@ networks:
       version: "0.10.4"
       since: 2026-11-30
     svs-on-current:
-      count: 3
+      count: 2
       of: 14
     minimum: "0.8"
     next:
@@ -463,7 +463,7 @@ networks:
             url: "https://sequencer-6.sv-1.dev.global.canton.network.mpch.io"
             role: legacy
       - name: "Orb-1-LP-1"
-        version: "0.10.4"
+        version: "0.10.5"
         scan: "https://scan.sv-1.dev.global.canton.network.orb1lp.mpch.io"
         sequencers:
           - serial: 8
