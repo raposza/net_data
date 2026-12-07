@@ -1,4 +1,4 @@
-timestamp: 2026-12-07T00:00:53Z
+timestamp: 2026-12-07T03:07:37Z
 networks:
   mainnet:
     current:
@@ -256,9 +256,6 @@ networks:
             role: null
           - serial: 4
             url: "https://sequencer-4.sv-1.test.global.canton.network.sync.global"
-            role: legacy
-          - serial: 3
-            url: "https://sequencer-3.sv-1.test.global.canton.network.sync.global"
             role: legacy
       - name: "Liberty-City-Ventures-1"
         version: "0.10.5"
