@@ -31,9 +31,9 @@ document states.
 
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DevNet | 0.11.0 | 0 / 14 | 2026-12-07 | 0.8 | 0.11.1 | 2027-01-11 | 0.10.5 |
+| DevNet | 0.10.5 | 14 / 14 | 2026-12-04 | 0.8 | 0.11.1 | 2027-01-11 | 0.10.5 |
 | TestNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.5 |
-| MainNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.10.5 | 2027-01-11 | 0.10.5 |
+| MainNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.11.0 | 2027-01-18 | 0.10.5 |
 
 ## Super Validators
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-07T14:37:54Z.
+Values as of 2026-12-07T19:45:55Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
