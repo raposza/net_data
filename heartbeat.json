@@ -1,7 +1,7 @@
 {
-  "checkedAt" : "2026-12-08T07:56:16Z",
+  "checkedAt" : "2026-12-08T10:56:18Z",
   "environment" : "prd",
-  "publicationId" : "pub_20261208T075612Z",
-  "uptimeHours" : 1221.26,
+  "publicationId" : "pub_20261208T105614Z",
+  "uptimeHours" : 1224.26,
   "note" : "liveness only: this branch carries no data and no history worth reading"
 }
