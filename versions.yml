@@ -1,4 +1,4 @@
-timestamp: 2026-12-08T14:30:47Z
+timestamp: 2026-12-08T15:46:23Z
 networks:
   mainnet:
     current:
@@ -9,9 +9,9 @@ networks:
       of: 13
     minimum: "0.8"
     next:
-      version: "0.11.0"
-      date: 2027-01-18
-      status: CONFIRMED
+      version: "0.10.6"
+      date: 2026-12-15
+      status: TENTATIVE
     reported: "0.10.5"
     migration-id: 4
     serial-id: 7
@@ -151,9 +151,9 @@ networks:
       of: 13
     minimum: "0.8"
     next:
-      version: "0.11.0"
-      date: 2027-01-11
-      status: CONFIRMED
+      version: "0.10.6"
+      date: 2026-12-10
+      status: TENTATIVE
     reported: "0.10.5"
     migration-id: 1
     serial-id: 5
@@ -317,9 +317,9 @@ networks:
       of: 14
     minimum: "0.8"
     next:
-      version: "0.11.1"
-      date: 2027-01-11
-      status: CONFIRMED
+      version: "0.10.6"
+      date: 2026-12-10
+      status: TENTATIVE
     reported: "0.10.5"
     migration-id: 1
     serial-id: 8
