@@ -1,4 +1,4 @@
-timestamp: 2026-12-09T09:42:51Z
+timestamp: 2026-12-09T09:46:17Z
 networks:
   mainnet:
     current:
@@ -420,9 +420,6 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.mpch.io"
             role: null
-          - serial: 6
-            url: "https://sequencer-6.sv-1.dev.global.canton.network.mpch.io"
-            role: legacy
       - name: "Orb-1-LP-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.dev.global.canton.network.orb1lp.mpch.io"
@@ -430,9 +427,6 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io"
             role: null
-          - serial: 7
-            url: "https://sequencer-7.sv-1.dev.global.canton.network.orb1lp.mpch.io"
-            role: legacy
           - serial: 6
             url: "https://sequencer-6.sv-1.dev.global.canton.network.orb1lp.mpch.io"
             role: legacy
