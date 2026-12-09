@@ -1,4 +1,4 @@
-timestamp: 2026-12-08T16:53:10Z
+timestamp: 2026-12-09T09:29:19Z
 networks:
   mainnet:
     current:
@@ -432,9 +432,6 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.mpch.io"
             role: null
-          - serial: 7
-            url: "https://sequencer-7.sv-1.dev.global.canton.network.mpch.io"
-            role: legacy
           - serial: 6
             url: "https://sequencer-6.sv-1.dev.global.canton.network.mpch.io"
             role: legacy
