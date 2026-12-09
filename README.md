@@ -31,7 +31,7 @@ document states.
 
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DevNet | 0.10.5 | 10 / 14 | 2026-12-04 | 0.8 | 0.10.6 | 2026-12-10 | 0.10.5 |
+| DevNet | 0.10.5 | 9 / 14 | 2026-12-04 | 0.8 | 0.10.6 | 2026-12-10 | 0.10.5 |
 | TestNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.10.6 | 2026-12-10 | 0.10.5 |
 | MainNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.10.6 | 2026-12-15 | 0.10.5 |
 
@@ -46,7 +46,7 @@ legacy, and one above it successor.
 
 ### DevNet
 
-14 nodes, serial 8: 10 on 0.10.5, 4 on 0.10.6.
+14 nodes, serial 8: 9 on 0.10.5, 5 on 0.10.6.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ legacy, and one above it successor.
 | Orb-1-LP-1 | 0.10.5 | scan.sv-1.dev.global.canton.network.orb1lp.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io |
 | Proof-Group-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.proofgroup.xyz | 8: sequencer-8.sv-1.dev.global.canton.network.proofgroup.xyz<br>7: sequencer-7.sv-1.dev.global.canton.network.proofgroup.xyz *(legacy)* |
 | SV-Nodeops-Limited | 0.10.5 | scan.sv.dev.global.canton.network.sv-nodeops.com | 8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
-| Tradeweb-Markets-1 | 0.10.5 | scan.sv-1.dev.global.canton.network.tradeweb.com | 8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com<br>7: sequencer-7.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
+| Tradeweb-Markets-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.tradeweb.com | 8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com<br>7: sequencer-7.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
 
 ### TestNet
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-09T18:36:14Z.
+Values as of 2026-12-09T21:06:58Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
