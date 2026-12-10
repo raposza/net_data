@@ -1,4 +1,4 @@
-timestamp: 2026-12-10T02:43:22Z
+timestamp: 2026-12-10T02:49:08Z
 networks:
   mainnet:
     current:
@@ -404,6 +404,9 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.lcv.mpch.io"
             role: null
+          - serial: 7
+            url: "https://sequencer-7.sv-1.dev.global.canton.network.lcv.mpch.io"
+            role: legacy
       - name: "MPC-Holding-Inc"
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.mpch.io"
