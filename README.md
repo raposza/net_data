@@ -31,7 +31,7 @@ document states.
 
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DevNet | 0.10.6 | 10 / 14 | 2026-12-10 | 0.8 | 0.11.0 | 2026-12-15 | 0.10.6 |
+| DevNet | 0.10.6 | 11 / 14 | 2026-12-10 | 0.8 | 0.11.0 | 2026-12-15 | 0.10.6 |
 | TestNet | 0.10.6 | 2 / 13 | 2026-12-10 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.6 |
 | MainNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.10.6 | 2026-12-15 | 0.10.5 |
 
@@ -46,7 +46,7 @@ legacy, and one above it successor.
 
 ### DevNet
 
-14 nodes, serial 8: 10 on 0.10.6, 4 on 0.10.5.
+14 nodes, serial 8: 11 on 0.10.6, 3 on 0.10.5.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ legacy, and one above it successor.
 | MPC-Holding-Inc | 0.10.6 | scan.sv-1.dev.global.canton.network.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.mpch.io *(legacy)* |
 | Orb-1-LP-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.orb1lp.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)* |
 | Proof-Group-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.proofgroup.xyz | 8: sequencer-8.sv-1.dev.global.canton.network.proofgroup.xyz<br>7: sequencer-7.sv-1.dev.global.canton.network.proofgroup.xyz *(legacy)* |
-| SV-Nodeops-Limited | 0.10.5 | scan.sv.dev.global.canton.network.sv-nodeops.com | 8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
+| SV-Nodeops-Limited | 0.10.6 | scan.sv.dev.global.canton.network.sv-nodeops.com | 8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
 | Tradeweb-Markets-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.tradeweb.com | 8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com<br>7: sequencer-7.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
 
 ### TestNet
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-10T02:54:52Z.
+Values as of 2026-12-10T03:00:37Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
