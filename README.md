@@ -32,7 +32,7 @@ document states.
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | DevNet | 0.10.6 | 12 / 14 | 2026-12-10 | 0.8 | 0.11.0 | 2026-12-15 | 0.10.6 |
-| TestNet | 0.10.6 | 4 / 13 | 2026-12-10 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.6 |
+| TestNet | 0.10.6 | 6 / 13 | 2026-12-10 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.6 |
 | MainNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.10.6 | 2026-12-15 | 0.10.5 |
 
 ## Super Validators
@@ -67,15 +67,15 @@ legacy, and one above it successor.
 
 ### TestNet
 
-13 nodes, serial 5: 9 on 0.10.5, 4 on 0.10.6.
+13 nodes, serial 5: 7 on 0.10.5, 6 on 0.10.6.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
 | C7-Technology-Services-Limited | 0.10.6 | scan.sv-1.test.global.canton.network.c7.digital | 5: sequencer-5.sv-1.test.global.canton.network.c7.digital<br>4: sequencer-4.sv-1.test.global.canton.network.c7.digital *(legacy)* |
 | Cumberland-1 | 0.10.5 | scan.sv-1.test.global.canton.network.cumberland.io | 5: sequencer-5.sv-1.test.global.canton.network.cumberland.io<br>4: sequencer-4.sv-1.test.global.canton.network.cumberland.io *(legacy)*<br>3: sequencer-3.sv-1.test.global.canton.network.cumberland.io *(legacy)* |
 | Cumberland-2 | 0.10.5 | scan.sv-2.test.global.canton.network.cumberland.io | 5: sequencer-5.sv-2.test.global.canton.network.cumberland.io<br>4: sequencer-4.sv-2.test.global.canton.network.cumberland.io *(legacy)*<br>3: sequencer-3.sv-2.test.global.canton.network.cumberland.io *(legacy)* |
-| Digital-Asset-1 | 0.10.5 | scan.sv-1.test.global.canton.network.digitalasset.com | 5: sequencer-5.sv-1.test.global.canton.network.digitalasset.com<br>4: sequencer-4.sv-1.test.global.canton.network.digitalasset.com *(legacy)* |
-| Digital-Asset-2 | 0.10.5 | scan.sv-2.test.global.canton.network.digitalasset.com | 5: sequencer-5.sv-2.test.global.canton.network.digitalasset.com<br>4: sequencer-4.sv-2.test.global.canton.network.digitalasset.com *(legacy)* |
+| Digital-Asset-1 | 0.10.6 | scan.sv-1.test.global.canton.network.digitalasset.com | 5: sequencer-5.sv-1.test.global.canton.network.digitalasset.com<br>4: sequencer-4.sv-1.test.global.canton.network.digitalasset.com *(legacy)* |
+| Digital-Asset-2 | 0.10.6 | scan.sv-2.test.global.canton.network.digitalasset.com | 5: sequencer-5.sv-2.test.global.canton.network.digitalasset.com<br>4: sequencer-4.sv-2.test.global.canton.network.digitalasset.com *(legacy)* |
 | Five-North-1 | 0.10.6 | scan.sv-1.test.global.canton.network.fivenorth.io | 5: sequencer-5.sv-1.test.global.canton.network.fivenorth.io<br>4: sequencer-4.sv-1.test.global.canton.network.fivenorth.io *(legacy)* |
 | Global-Synchronizer-Foundation | 0.10.6 | scan.sv-1.test.global.canton.network.sync.global | 5: sequencer-5.sv-1.test.global.canton.network.sync.global<br>4: sequencer-4.sv-1.test.global.canton.network.sync.global *(legacy)* |
 | Liberty-City-Ventures-1 | 0.10.5 | scan.sv-1.test.global.canton.network.lcv.mpch.io | 5: sequencer-5.sv-1.test.global.canton.network.lcv.mpch.io<br>4: sequencer-4.sv-1.test.global.canton.network.lcv.mpch.io *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-10T07:53:03Z.
+Values as of 2026-12-10T09:17:03Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
