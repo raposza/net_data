@@ -32,7 +32,7 @@ document states.
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | DevNet | 0.10.6 | 7 / 14 | 2026-12-10 | 0.8 | 0.11.0 | 2026-12-15 | 0.10.6 |
-| TestNet | 0.10.6 | 1 / 13 | 2026-12-10 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.6 |
+| TestNet | 0.10.6 | 2 / 13 | 2026-12-10 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.6 |
 | MainNet | 0.10.5 | 13 / 13 | 2026-12-07 | 0.8 | 0.10.6 | 2026-12-15 | 0.10.5 |
 
 ## Super Validators
@@ -67,11 +67,11 @@ legacy, and one above it successor.
 
 ### TestNet
 
-13 nodes, serial 5: 12 on 0.10.5, 1 on 0.10.6.
+13 nodes, serial 5: 11 on 0.10.5, 2 on 0.10.6.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
-| C7-Technology-Services-Limited | 0.10.5 | scan.sv-1.test.global.canton.network.c7.digital | 5: sequencer-5.sv-1.test.global.canton.network.c7.digital<br>4: sequencer-4.sv-1.test.global.canton.network.c7.digital *(legacy)*<br>3: sequencer-3.sv-1.test.global.canton.network.c7.digital *(legacy)* |
+| C7-Technology-Services-Limited | 0.10.6 | scan.sv-1.test.global.canton.network.c7.digital | 5: sequencer-5.sv-1.test.global.canton.network.c7.digital<br>4: sequencer-4.sv-1.test.global.canton.network.c7.digital *(legacy)*<br>3: sequencer-3.sv-1.test.global.canton.network.c7.digital *(legacy)* |
 | Cumberland-1 | 0.10.5 | scan.sv-1.test.global.canton.network.cumberland.io | 5: sequencer-5.sv-1.test.global.canton.network.cumberland.io<br>4: sequencer-4.sv-1.test.global.canton.network.cumberland.io *(legacy)*<br>3: sequencer-3.sv-1.test.global.canton.network.cumberland.io *(legacy)* |
 | Cumberland-2 | 0.10.5 | scan.sv-2.test.global.canton.network.cumberland.io | 5: sequencer-5.sv-2.test.global.canton.network.cumberland.io<br>4: sequencer-4.sv-2.test.global.canton.network.cumberland.io *(legacy)*<br>3: sequencer-3.sv-2.test.global.canton.network.cumberland.io *(legacy)* |
 | Digital-Asset-1 | 0.10.5 | scan.sv-1.test.global.canton.network.digitalasset.com | 5: sequencer-5.sv-1.test.global.canton.network.digitalasset.com<br>4: sequencer-4.sv-1.test.global.canton.network.digitalasset.com *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-10T00:28:14Z.
+Values as of 2026-12-10T00:40:39Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
