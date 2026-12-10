@@ -1,4 +1,4 @@
-timestamp: 2026-12-10T00:41:47Z
+timestamp: 2026-12-10T01:31:02Z
 networks:
   mainnet:
     current:
@@ -25,9 +25,6 @@ networks:
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.c7.digital"
             role: null
-          - serial: 6
-            url: "https://sequencer-6.sv-1.global.canton.network.c7.digital"
-            role: legacy
       - name: "Cumberland-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.cumberland.io"
