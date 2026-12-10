@@ -1,4 +1,4 @@
-timestamp: 2026-12-10T12:44:01Z
+timestamp: 2026-12-10T12:54:10Z
 networks:
   mainnet:
     current:
@@ -292,7 +292,7 @@ networks:
       version: "0.10.6"
       since: 2026-12-10
     svs-on-current:
-      count: 12
+      count: 13
       of: 14
     minimum: "0.8"
     next:
@@ -329,7 +329,7 @@ networks:
             url: "https://sequencer-6.sv-1.dev.global.canton.network.cumberland.io"
             role: legacy
       - name: "Cumberland-2"
-        version: "0.10.5"
+        version: "0.10.6"
         scan: "https://scan.sv-2.dev.global.canton.network.cumberland.io"
         sequencers:
           - serial: 8
