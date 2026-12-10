@@ -1,4 +1,4 @@
-timestamp: 2026-12-09T23:59:56Z
+timestamp: 2026-12-10T00:01:06Z
 networks:
   mainnet:
     current:
@@ -144,17 +144,17 @@ networks:
             role: legacy
   testnet:
     current:
-      version: "0.10.5"
-      since: 2026-12-07
+      version: "0.10.6"
+      since: 2026-12-10
     svs-on-current:
-      count: 13
+      count: 0
       of: 13
     minimum: "0.8"
     next:
-      version: "0.10.6"
-      date: 2026-12-10
+      version: "0.11.0"
+      date: 2027-01-11
       status: CONFIRMED
-    reported: "0.10.5"
+    reported: "0.10.6"
     migration-id: 1
     serial-id: 5
     successor: null
@@ -301,15 +301,15 @@ networks:
             role: legacy
   devnet:
     current:
-      version: "0.10.5"
-      since: 2026-12-04
+      version: "0.10.6"
+      since: 2026-12-10
     svs-on-current:
-      count: 8
+      count: 6
       of: 14
     minimum: "0.8"
     next:
-      version: "0.10.6"
-      date: 2026-12-10
+      version: "0.11.0"
+      date: 2026-12-15
       status: CONFIRMED
     reported: "0.10.6"
     migration-id: 1
