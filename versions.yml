@@ -1,4 +1,4 @@
-timestamp: 2026-12-10T14:19:49Z
+timestamp: 2026-12-10T16:11:53Z
 networks:
   mainnet:
     current:
@@ -83,9 +83,6 @@ networks:
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.lcv.mpch.io"
             role: null
-          - serial: 6
-            url: "https://sequencer-6.sv-1.global.canton.network.lcv.mpch.io"
-            role: legacy
       - name: "MPC-Holding-Inc"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.mpch.io"
@@ -103,9 +100,6 @@ networks:
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.orb1lp.mpch.io"
             role: null
-          - serial: 6
-            url: "https://sequencer-6.sv-1.global.canton.network.orb1lp.mpch.io"
-            role: legacy
       - name: "Proof-Group-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.proofgroup.xyz"
