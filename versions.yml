@@ -1,4 +1,4 @@
-timestamp: 2026-12-10T02:14:54Z
+timestamp: 2026-12-10T02:34:05Z
 networks:
   mainnet:
     current:
@@ -308,7 +308,7 @@ networks:
     reported: "0.10.6"
     migration-id: 1
     serial-id: 8
-    successor: null
+    successor: "0.10.6"
     legacy: "0.10.2"
     super-validators:
       - name: "C7-Technology-Services-Limited"
