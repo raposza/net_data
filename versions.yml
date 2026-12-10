@@ -1,4 +1,4 @@
-timestamp: 2026-12-10T16:40:02Z
+timestamp: 2026-12-10T22:05:00Z
 networks:
   mainnet:
     current:
@@ -104,9 +104,6 @@ networks:
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.proofgroup.xyz"
             role: null
-          - serial: 6
-            url: "https://sequencer-6.sv-1.global.canton.network.proofgroup.xyz"
-            role: legacy
       - name: "SV-Nodeops-Limited"
         version: "0.10.5"
         scan: "https://scan.sv.global.canton.network.sv-nodeops.com"
