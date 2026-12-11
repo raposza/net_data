@@ -1,4 +1,4 @@
-timestamp: 2026-12-11T14:23:10Z
+timestamp: 2026-12-11T14:28:53Z
 networks:
   mainnet:
     current:
@@ -128,6 +128,9 @@ networks:
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.proofgroup.xyz"
         sequencers:
+          - serial: 8
+            url: "https://sequencer-8.sv-1.global.canton.network.proofgroup.xyz"
+            role: successor
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.proofgroup.xyz"
             role: null
