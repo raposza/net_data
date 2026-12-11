@@ -91,19 +91,19 @@ legacy, and one above it successor.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
-| C7-Technology-Services-Limited | 0.10.5 | scan.sv-1.global.canton.network.c7.digital | 7: sequencer-7.sv-1.global.canton.network.c7.digital |
+| C7-Technology-Services-Limited | 0.10.5 | scan.sv-1.global.canton.network.c7.digital | 8: sequencer-8.sv-1.global.canton.network.c7.digital *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.c7.digital |
 | Cumberland-1 | 0.10.5 | scan.sv-1.global.canton.network.cumberland.io | 7: sequencer-7.sv-1.global.canton.network.cumberland.io<br>6: sequencer-6.sv-1.global.canton.network.cumberland.io *(legacy)* |
 | Cumberland-2 | 0.10.5 | scan.sv-2.global.canton.network.cumberland.io | 7: sequencer-7.sv-2.global.canton.network.cumberland.io<br>6: sequencer-6.sv-2.global.canton.network.cumberland.io *(legacy)* |
-| Digital-Asset-1 | 0.10.5 | scan.sv-1.global.canton.network.digitalasset.com | 7: sequencer-7.sv-1.global.canton.network.digitalasset.com |
+| Digital-Asset-1 | 0.10.5 | scan.sv-1.global.canton.network.digitalasset.com | 8: sequencer-8.sv-1.global.canton.network.digitalasset.com *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.digitalasset.com |
 | Digital-Asset-2 | 0.10.5 | scan.sv-2.global.canton.network.digitalasset.com | 7: sequencer-7.sv-2.global.canton.network.digitalasset.com |
 | Five-North-1 | 0.10.5 | scan.sv-1.global.canton.network.fivenorth.io | 7: sequencer-7.sv-1.global.canton.network.fivenorth.io<br>6: sequencer-6.sv-1.global.canton.network.fivenorth.io *(legacy)* |
-| Global-Synchronizer-Foundation | 0.10.5 | scan.sv-1.global.canton.network.sync.global | 7: sequencer-7.sv-1.global.canton.network.sync.global |
-| Liberty-City-Ventures-1 | 0.10.5 | scan.sv-1.global.canton.network.lcv.mpch.io | 7: sequencer-7.sv-1.global.canton.network.lcv.mpch.io |
-| MPC-Holding-Inc | 0.10.5 | scan.sv-1.global.canton.network.mpch.io | 7: sequencer-7.sv-1.global.canton.network.mpch.io |
-| Orb-1-LP-1 | 0.10.5 | scan.sv-1.global.canton.network.orb1lp.mpch.io | 7: sequencer-7.sv-1.global.canton.network.orb1lp.mpch.io |
+| Global-Synchronizer-Foundation | 0.10.5 | scan.sv-1.global.canton.network.sync.global | 8: sequencer-8.sv-1.global.canton.network.sync.global *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.sync.global |
+| Liberty-City-Ventures-1 | 0.10.5 | scan.sv-1.global.canton.network.lcv.mpch.io | 8: sequencer-8.sv-1.global.canton.network.lcv.mpch.io *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.lcv.mpch.io |
+| MPC-Holding-Inc | 0.10.5 | scan.sv-1.global.canton.network.mpch.io | 8: sequencer-8.sv-1.global.canton.network.mpch.io *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.mpch.io |
+| Orb-1-LP-1 | 0.10.5 | scan.sv-1.global.canton.network.orb1lp.mpch.io | 8: sequencer-8.sv-1.global.canton.network.orb1lp.mpch.io *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.orb1lp.mpch.io |
 | Proof-Group-1 | 0.10.5 | scan.sv-1.global.canton.network.proofgroup.xyz | 7: sequencer-7.sv-1.global.canton.network.proofgroup.xyz |
-| SV-Nodeops-Limited | 0.10.5 | scan.sv.global.canton.network.sv-nodeops.com | 7: sequencer-7.sv.global.canton.network.sv-nodeops.com |
-| Tradeweb-Markets-1 | 0.10.5 | scan.sv-1.global.canton.network.tradeweb.com | 7: sequencer-7.sv-1.global.canton.network.tradeweb.com<br>6: sequencer-6.sv-1.global.canton.network.tradeweb.com *(legacy)* |
+| SV-Nodeops-Limited | 0.10.5 | scan.sv.global.canton.network.sv-nodeops.com | 8: sequencer-8.sv.global.canton.network.sv-nodeops.com *(successor)*<br>7: sequencer-7.sv.global.canton.network.sv-nodeops.com |
+| Tradeweb-Markets-1 | 0.10.5 | scan.sv-1.global.canton.network.tradeweb.com | 8: sequencer-8.sv-1.global.canton.network.tradeweb.com *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.tradeweb.com |
 
 ## Sources
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-11T13:05:16Z.
+Values as of 2026-12-11T14:17:27Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
