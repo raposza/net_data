@@ -14,7 +14,7 @@ is edited by hand. The same values are in [`versions.yml`](versions.yml) for mac
 
 ## Latest Splice release
 
-**0.10.6**
+**0.11.0**
 
 The highest version the Splice tags endpoint carries. A release existing is
 not a network running it; what each network runs is below.
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-10T22:05:00Z.
+Values as of 2026-12-11T13:05:16Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
