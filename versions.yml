@@ -1,4 +1,4 @@
-timestamp: 2026-12-11T14:17:27Z
+timestamp: 2026-12-11T14:23:10Z
 networks:
   mainnet:
     current:
@@ -32,6 +32,9 @@ networks:
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.cumberland.io"
         sequencers:
+          - serial: 8
+            url: "https://sequencer-8.sv-1.global.canton.network.cumberland.io"
+            role: successor
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.cumberland.io"
             role: null
@@ -42,6 +45,9 @@ networks:
         version: "0.10.5"
         scan: "https://scan.sv-2.global.canton.network.cumberland.io"
         sequencers:
+          - serial: 8
+            url: "https://sequencer-8.sv-2.global.canton.network.cumberland.io"
+            role: successor
           - serial: 7
             url: "https://sequencer-7.sv-2.global.canton.network.cumberland.io"
             role: null
@@ -62,6 +68,9 @@ networks:
         version: "0.10.5"
         scan: "https://scan.sv-2.global.canton.network.digitalasset.com"
         sequencers:
+          - serial: 8
+            url: "https://sequencer-8.sv-2.global.canton.network.digitalasset.com"
+            role: successor
           - serial: 7
             url: "https://sequencer-7.sv-2.global.canton.network.digitalasset.com"
             role: null

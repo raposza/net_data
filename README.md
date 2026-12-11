@@ -92,10 +92,10 @@ legacy, and one above it successor.
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
 | C7-Technology-Services-Limited | 0.10.5 | scan.sv-1.global.canton.network.c7.digital | 8: sequencer-8.sv-1.global.canton.network.c7.digital *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.c7.digital |
-| Cumberland-1 | 0.10.5 | scan.sv-1.global.canton.network.cumberland.io | 7: sequencer-7.sv-1.global.canton.network.cumberland.io<br>6: sequencer-6.sv-1.global.canton.network.cumberland.io *(legacy)* |
-| Cumberland-2 | 0.10.5 | scan.sv-2.global.canton.network.cumberland.io | 7: sequencer-7.sv-2.global.canton.network.cumberland.io<br>6: sequencer-6.sv-2.global.canton.network.cumberland.io *(legacy)* |
+| Cumberland-1 | 0.10.5 | scan.sv-1.global.canton.network.cumberland.io | 8: sequencer-8.sv-1.global.canton.network.cumberland.io *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.cumberland.io<br>6: sequencer-6.sv-1.global.canton.network.cumberland.io *(legacy)* |
+| Cumberland-2 | 0.10.5 | scan.sv-2.global.canton.network.cumberland.io | 8: sequencer-8.sv-2.global.canton.network.cumberland.io *(successor)*<br>7: sequencer-7.sv-2.global.canton.network.cumberland.io<br>6: sequencer-6.sv-2.global.canton.network.cumberland.io *(legacy)* |
 | Digital-Asset-1 | 0.10.5 | scan.sv-1.global.canton.network.digitalasset.com | 8: sequencer-8.sv-1.global.canton.network.digitalasset.com *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.digitalasset.com |
-| Digital-Asset-2 | 0.10.5 | scan.sv-2.global.canton.network.digitalasset.com | 7: sequencer-7.sv-2.global.canton.network.digitalasset.com |
+| Digital-Asset-2 | 0.10.5 | scan.sv-2.global.canton.network.digitalasset.com | 8: sequencer-8.sv-2.global.canton.network.digitalasset.com *(successor)*<br>7: sequencer-7.sv-2.global.canton.network.digitalasset.com |
 | Five-North-1 | 0.10.5 | scan.sv-1.global.canton.network.fivenorth.io | 7: sequencer-7.sv-1.global.canton.network.fivenorth.io<br>6: sequencer-6.sv-1.global.canton.network.fivenorth.io *(legacy)* |
 | Global-Synchronizer-Foundation | 0.10.5 | scan.sv-1.global.canton.network.sync.global | 8: sequencer-8.sv-1.global.canton.network.sync.global *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.sync.global |
 | Liberty-City-Ventures-1 | 0.10.5 | scan.sv-1.global.canton.network.lcv.mpch.io | 8: sequencer-8.sv-1.global.canton.network.lcv.mpch.io *(successor)*<br>7: sequencer-7.sv-1.global.canton.network.lcv.mpch.io |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-11T14:17:27Z.
+Values as of 2026-12-11T14:23:10Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
