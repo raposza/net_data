@@ -1,4 +1,4 @@
-timestamp: 2026-12-12T14:16:06Z
+timestamp: 2026-12-12T14:21:50Z
 networks:
   mainnet:
     current:
@@ -375,6 +375,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv.dev.global.canton.network.digitalasset.com"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv.dev.global.canton.network.digitalasset.com"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv.dev.global.canton.network.digitalasset.com"
             role: null
@@ -398,6 +401,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-2.dev.global.canton.network.digitalasset.com"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-2.dev.global.canton.network.digitalasset.com"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-2.dev.global.canton.network.digitalasset.com"
             role: null
