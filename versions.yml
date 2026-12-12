@@ -1,4 +1,4 @@
-timestamp: 2026-12-12T14:27:37Z
+timestamp: 2026-12-12T14:33:24Z
 networks:
   mainnet:
     current:
@@ -14,9 +14,9 @@ networks:
       status: CONFIRMED
     reported: "0.10.5"
     migration-id: 4
-    serial-id: 7
-    successor: "0.10.5"
-    legacy: null
+    serial-id: 8
+    successor: null
+    legacy: "0.10.5"
     super-validators:
       - name: "C7-Technology-Services-Limited"
         version: "0.10.5"
@@ -24,20 +24,20 @@ networks:
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.c7.digital"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.c7.digital"
-            role: null
+            role: legacy
       - name: "Cumberland-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.cumberland.io"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.cumberland.io"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.cumberland.io"
-            role: null
+            role: legacy
           - serial: 6
             url: "https://sequencer-6.sv-1.global.canton.network.cumberland.io"
             role: legacy
@@ -47,10 +47,10 @@ networks:
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-2.global.canton.network.cumberland.io"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-2.global.canton.network.cumberland.io"
-            role: null
+            role: legacy
           - serial: 6
             url: "https://sequencer-6.sv-2.global.canton.network.cumberland.io"
             role: legacy
@@ -60,27 +60,27 @@ networks:
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.digitalasset.com"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.digitalasset.com"
-            role: null
+            role: legacy
       - name: "Digital-Asset-2"
         version: "0.10.5"
         scan: "https://scan.sv-2.global.canton.network.digitalasset.com"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-2.global.canton.network.digitalasset.com"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-2.global.canton.network.digitalasset.com"
-            role: null
+            role: legacy
       - name: "Five-North-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.fivenorth.io"
         sequencers:
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.fivenorth.io"
-            role: null
+            role: legacy
           - serial: 6
             url: "https://sequencer-6.sv-1.global.canton.network.fivenorth.io"
             role: legacy
@@ -90,70 +90,70 @@ networks:
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.sync.global"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.sync.global"
-            role: null
+            role: legacy
       - name: "Liberty-City-Ventures-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.lcv.mpch.io"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.lcv.mpch.io"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.lcv.mpch.io"
-            role: null
+            role: legacy
       - name: "MPC-Holding-Inc"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.mpch.io"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.mpch.io"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.mpch.io"
-            role: null
+            role: legacy
       - name: "Orb-1-LP-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.orb1lp.mpch.io"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.orb1lp.mpch.io"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.orb1lp.mpch.io"
-            role: null
+            role: legacy
       - name: "Proof-Group-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.proofgroup.xyz"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.proofgroup.xyz"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.proofgroup.xyz"
-            role: null
+            role: legacy
       - name: "SV-Nodeops-Limited"
         version: "0.10.5"
         scan: "https://scan.sv.global.canton.network.sv-nodeops.com"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv.global.canton.network.sv-nodeops.com"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv.global.canton.network.sv-nodeops.com"
-            role: null
+            role: legacy
       - name: "Tradeweb-Markets-1"
         version: "0.10.5"
         scan: "https://scan.sv-1.global.canton.network.tradeweb.com"
         sequencers:
           - serial: 8
             url: "https://sequencer-8.sv-1.global.canton.network.tradeweb.com"
-            role: successor
+            role: null
           - serial: 7
             url: "https://sequencer-7.sv-1.global.canton.network.tradeweb.com"
-            role: null
+            role: legacy
   testnet:
     current:
       version: "0.10.6"
