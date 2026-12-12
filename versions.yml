@@ -1,4 +1,4 @@
-timestamp: 2026-12-11T14:28:53Z
+timestamp: 2026-12-12T14:16:06Z
 networks:
   mainnet:
     current:
@@ -330,6 +330,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.c7.digital"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.c7.digital"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.c7.digital"
             role: null
@@ -340,6 +343,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.cumberland.io"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.cumberland.io"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.cumberland.io"
             role: null
@@ -353,6 +359,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-2.dev.global.canton.network.cumberland.io"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-2.dev.global.canton.network.cumberland.io"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-2.dev.global.canton.network.cumberland.io"
             role: null
@@ -376,6 +385,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.digitalasset.com"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.digitalasset.com"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.digitalasset.com"
             role: null
@@ -396,6 +408,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.fivenorth.io"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.fivenorth.io"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.fivenorth.io"
             role: null
@@ -406,6 +421,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.sync.global"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.sync.global"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.sync.global"
             role: null
@@ -416,6 +434,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.lcv.mpch.io"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.lcv.mpch.io"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.lcv.mpch.io"
             role: null
@@ -426,6 +447,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.mpch.io"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.mpch.io"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.mpch.io"
             role: null
@@ -436,6 +460,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.orb1lp.mpch.io"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.orb1lp.mpch.io"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io"
             role: null
@@ -456,6 +483,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv.dev.global.canton.network.sv-nodeops.com"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv.dev.global.canton.network.sv-nodeops.com"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv.dev.global.canton.network.sv-nodeops.com"
             role: null
@@ -466,6 +496,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.tradeweb.com"
         sequencers:
+          - serial: 9
+            url: "https://sequencer-9.sv-1.dev.global.canton.network.tradeweb.com"
+            role: successor
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.tradeweb.com"
             role: null

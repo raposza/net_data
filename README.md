@@ -50,20 +50,20 @@ legacy, and one above it successor.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
-| C7-Technology-Services-Limited | 0.10.6 | scan.sv-1.dev.global.canton.network.c7.digital | 8: sequencer-8.sv-1.dev.global.canton.network.c7.digital<br>7: sequencer-7.sv-1.dev.global.canton.network.c7.digital *(legacy)* |
-| Cumberland-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.cumberland.io | 8: sequencer-8.sv-1.dev.global.canton.network.cumberland.io<br>7: sequencer-7.sv-1.dev.global.canton.network.cumberland.io *(legacy)*<br>6: sequencer-6.sv-1.dev.global.canton.network.cumberland.io *(legacy)* |
-| Cumberland-2 | 0.10.6 | scan.sv-2.dev.global.canton.network.cumberland.io | 8: sequencer-8.sv-2.dev.global.canton.network.cumberland.io<br>7: sequencer-7.sv-2.dev.global.canton.network.cumberland.io *(legacy)*<br>6: sequencer-6.sv-2.dev.global.canton.network.cumberland.io *(legacy)* |
+| C7-Technology-Services-Limited | 0.10.6 | scan.sv-1.dev.global.canton.network.c7.digital | 9: sequencer-9.sv-1.dev.global.canton.network.c7.digital *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.c7.digital<br>7: sequencer-7.sv-1.dev.global.canton.network.c7.digital *(legacy)* |
+| Cumberland-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.cumberland.io | 9: sequencer-9.sv-1.dev.global.canton.network.cumberland.io *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.cumberland.io<br>7: sequencer-7.sv-1.dev.global.canton.network.cumberland.io *(legacy)*<br>6: sequencer-6.sv-1.dev.global.canton.network.cumberland.io *(legacy)* |
+| Cumberland-2 | 0.10.6 | scan.sv-2.dev.global.canton.network.cumberland.io | 9: sequencer-9.sv-2.dev.global.canton.network.cumberland.io *(successor)*<br>8: sequencer-8.sv-2.dev.global.canton.network.cumberland.io<br>7: sequencer-7.sv-2.dev.global.canton.network.cumberland.io *(legacy)*<br>6: sequencer-6.sv-2.dev.global.canton.network.cumberland.io *(legacy)* |
 | DA-Helm-Test-Node | 0.10.6 | scan.sv.dev.global.canton.network.digitalasset.com | 8: sequencer-8.sv.dev.global.canton.network.digitalasset.com<br>7: sequencer-7.sv.dev.global.canton.network.digitalasset.com *(legacy)* |
-| Digital-Asset-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.digitalasset.com | 8: sequencer-8.sv-1.dev.global.canton.network.digitalasset.com<br>7: sequencer-7.sv-1.dev.global.canton.network.digitalasset.com *(legacy)* |
+| Digital-Asset-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.digitalasset.com | 9: sequencer-9.sv-1.dev.global.canton.network.digitalasset.com *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.digitalasset.com<br>7: sequencer-7.sv-1.dev.global.canton.network.digitalasset.com *(legacy)* |
 | Digital-Asset-2 | 0.10.6 | scan.sv-2.dev.global.canton.network.digitalasset.com | 8: sequencer-8.sv-2.dev.global.canton.network.digitalasset.com<br>7: sequencer-7.sv-2.dev.global.canton.network.digitalasset.com *(legacy)* |
-| Five-North-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.fivenorth.io | 8: sequencer-8.sv-1.dev.global.canton.network.fivenorth.io<br>7: sequencer-7.sv-1.dev.global.canton.network.fivenorth.io *(legacy)* |
-| Global-Synchronizer-Foundation | 0.10.6 | scan.sv-1.dev.global.canton.network.sync.global | 8: sequencer-8.sv-1.dev.global.canton.network.sync.global<br>7: sequencer-7.sv-1.dev.global.canton.network.sync.global *(legacy)* |
-| Liberty-City-Ventures-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.lcv.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.lcv.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.lcv.mpch.io *(legacy)* |
-| MPC-Holding-Inc | 0.10.6 | scan.sv-1.dev.global.canton.network.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.mpch.io *(legacy)* |
-| Orb-1-LP-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.orb1lp.mpch.io | 8: sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)* |
+| Five-North-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.fivenorth.io | 9: sequencer-9.sv-1.dev.global.canton.network.fivenorth.io *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.fivenorth.io<br>7: sequencer-7.sv-1.dev.global.canton.network.fivenorth.io *(legacy)* |
+| Global-Synchronizer-Foundation | 0.10.6 | scan.sv-1.dev.global.canton.network.sync.global | 9: sequencer-9.sv-1.dev.global.canton.network.sync.global *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.sync.global<br>7: sequencer-7.sv-1.dev.global.canton.network.sync.global *(legacy)* |
+| Liberty-City-Ventures-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.lcv.mpch.io | 9: sequencer-9.sv-1.dev.global.canton.network.lcv.mpch.io *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.lcv.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.lcv.mpch.io *(legacy)* |
+| MPC-Holding-Inc | 0.10.6 | scan.sv-1.dev.global.canton.network.mpch.io | 9: sequencer-9.sv-1.dev.global.canton.network.mpch.io *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.mpch.io *(legacy)* |
+| Orb-1-LP-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.orb1lp.mpch.io | 9: sequencer-9.sv-1.dev.global.canton.network.orb1lp.mpch.io *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io<br>7: sequencer-7.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)* |
 | Proof-Group-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.proofgroup.xyz | 8: sequencer-8.sv-1.dev.global.canton.network.proofgroup.xyz<br>7: sequencer-7.sv-1.dev.global.canton.network.proofgroup.xyz *(legacy)* |
-| SV-Nodeops-Limited | 0.10.6 | scan.sv.dev.global.canton.network.sv-nodeops.com | 8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
-| Tradeweb-Markets-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.tradeweb.com | 8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com<br>7: sequencer-7.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
+| SV-Nodeops-Limited | 0.10.6 | scan.sv.dev.global.canton.network.sv-nodeops.com | 9: sequencer-9.sv.dev.global.canton.network.sv-nodeops.com *(successor)*<br>8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
+| Tradeweb-Markets-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.tradeweb.com | 9: sequencer-9.sv-1.dev.global.canton.network.tradeweb.com *(successor)*<br>8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com<br>7: sequencer-7.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
 
 ### TestNet
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-11T14:28:53Z.
+Values as of 2026-12-12T14:16:06Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
