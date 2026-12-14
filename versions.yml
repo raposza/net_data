@@ -1,4 +1,4 @@
-timestamp: 2026-12-14T13:25:22Z
+timestamp: 2026-12-14T14:06:21Z
 networks:
   mainnet:
     current:
@@ -232,6 +232,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.fivenorth.io"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.fivenorth.io"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.fivenorth.io"
             role: null
