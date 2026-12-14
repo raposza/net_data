@@ -1,4 +1,4 @@
-timestamp: 2026-12-14T14:06:21Z
+timestamp: 2026-12-14T14:12:07Z
 networks:
   mainnet:
     current:
@@ -176,6 +176,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.c7.digital"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.c7.digital"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.c7.digital"
             role: null
@@ -186,6 +189,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.cumberland.io"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.cumberland.io"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.cumberland.io"
             role: null
@@ -199,6 +205,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-2.test.global.canton.network.cumberland.io"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-2.test.global.canton.network.cumberland.io"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-2.test.global.canton.network.cumberland.io"
             role: null
@@ -212,6 +221,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.digitalasset.com"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.digitalasset.com"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.digitalasset.com"
             role: null
@@ -222,6 +234,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-2.test.global.canton.network.digitalasset.com"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-2.test.global.canton.network.digitalasset.com"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-2.test.global.canton.network.digitalasset.com"
             role: null
@@ -245,6 +260,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.sync.global"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.sync.global"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.sync.global"
             role: null
@@ -255,6 +273,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.lcv.mpch.io"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.lcv.mpch.io"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.lcv.mpch.io"
             role: null
@@ -265,6 +286,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.mpch.io"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.mpch.io"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.mpch.io"
             role: null
@@ -275,6 +299,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv-1.test.global.canton.network.orb1lp.mpch.io"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv-1.test.global.canton.network.orb1lp.mpch.io"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv-1.test.global.canton.network.orb1lp.mpch.io"
             role: null
@@ -295,6 +322,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv.test.global.canton.network.sv-nodeops.com"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv.test.global.canton.network.sv-nodeops.com"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv.test.global.canton.network.sv-nodeops.com"
             role: null
