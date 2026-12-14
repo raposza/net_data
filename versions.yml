@@ -1,4 +1,4 @@
-timestamp: 2026-12-14T17:06:44Z
+timestamp: 2026-12-14T17:20:30Z
 networks:
   mainnet:
     current:
@@ -338,6 +338,9 @@ networks:
         version: "0.10.6"
         scan: "https://scan.sv.test.global.canton.network.tradeweb.com"
         sequencers:
+          - serial: 6
+            url: "https://sequencer-6.sv.test.global.canton.network.tradeweb.com"
+            role: successor
           - serial: 5
             url: "https://sequencer-5.sv.test.global.canton.network.tradeweb.com"
             role: null
