@@ -1,4 +1,4 @@
-timestamp: 2026-12-15T10:57:37Z
+timestamp: 2026-12-15T13:59:07Z
 networks:
   mainnet:
     current:
@@ -352,7 +352,7 @@ networks:
       version: "0.11.0"
       since: 2026-12-15
     svs-on-current:
-      count: 7
+      count: 8
       of: 14
     minimum: "0.8"
     next:
@@ -411,7 +411,7 @@ networks:
             url: "https://sequencer-6.sv-2.dev.global.canton.network.cumberland.io"
             role: legacy
       - name: "DA-Helm-Test-Node"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv.dev.global.canton.network.digitalasset.com"
         sequencers:
           - serial: 9
