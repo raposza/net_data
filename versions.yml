@@ -1,4 +1,4 @@
-timestamp: 2026-12-15T03:51:33Z
+timestamp: 2026-12-15T09:31:29Z
 networks:
   mainnet:
     current:
@@ -352,7 +352,7 @@ networks:
       version: "0.11.0"
       since: 2026-12-15
     svs-on-current:
-      count: 4
+      count: 5
       of: 14
     minimum: "0.8"
     next:
@@ -450,7 +450,7 @@ networks:
             url: "https://sequencer-7.sv-2.dev.global.canton.network.digitalasset.com"
             role: legacy
       - name: "Five-North-1"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv-1.dev.global.canton.network.fivenorth.io"
         sequencers:
           - serial: 9
@@ -459,9 +459,6 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.fivenorth.io"
             role: null
-          - serial: 7
-            url: "https://sequencer-7.sv-1.dev.global.canton.network.fivenorth.io"
-            role: legacy
       - name: "Global-Synchronizer-Foundation"
         version: "0.10.6"
         scan: "https://scan.sv-1.dev.global.canton.network.sync.global"
