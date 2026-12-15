@@ -1,4 +1,4 @@
-timestamp: 2026-12-15T09:31:29Z
+timestamp: 2026-12-15T10:57:37Z
 networks:
   mainnet:
     current:
@@ -352,7 +352,7 @@ networks:
       version: "0.11.0"
       since: 2026-12-15
     svs-on-current:
-      count: 5
+      count: 7
       of: 14
     minimum: "0.8"
     next:
@@ -424,7 +424,7 @@ networks:
             url: "https://sequencer-7.sv.dev.global.canton.network.digitalasset.com"
             role: legacy
       - name: "Digital-Asset-1"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv-1.dev.global.canton.network.digitalasset.com"
         sequencers:
           - serial: 9
@@ -437,7 +437,7 @@ networks:
             url: "https://sequencer-7.sv-1.dev.global.canton.network.digitalasset.com"
             role: legacy
       - name: "Digital-Asset-2"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv-2.dev.global.canton.network.digitalasset.com"
         sequencers:
           - serial: 9
