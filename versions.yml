@@ -1,4 +1,4 @@
-timestamp: 2026-12-16T02:46:06Z
+timestamp: 2026-12-16T03:08:56Z
 networks:
   mainnet:
     current:
@@ -346,7 +346,7 @@ networks:
       version: "0.11.0"
       since: 2026-12-15
     svs-on-current:
-      count: 9
+      count: 10
       of: 14
     minimum: "0.8"
     next:
@@ -360,7 +360,7 @@ networks:
     legacy: "0.10.6"
     super-validators:
       - name: "C7-Technology-Services-Limited"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv-1.dev.global.canton.network.c7.digital"
         sequencers:
           - serial: 9
