@@ -1,4 +1,4 @@
-timestamp: 2026-12-16T02:17:33Z
+timestamp: 2026-12-16T02:28:59Z
 networks:
   mainnet:
     current:
@@ -346,7 +346,7 @@ networks:
       version: "0.11.0"
       since: 2026-12-15
     svs-on-current:
-      count: 8
+      count: 9
       of: 14
     minimum: "0.8"
     next:
@@ -448,7 +448,7 @@ networks:
             url: "https://sequencer-8.sv-1.dev.global.canton.network.fivenorth.io"
             role: legacy
       - name: "Global-Synchronizer-Foundation"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv-1.dev.global.canton.network.sync.global"
         sequencers:
           - serial: 9
