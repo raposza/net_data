@@ -1,4 +1,4 @@
-timestamp: 2026-12-17T01:45:28Z
+timestamp: 2026-12-17T08:11:09Z
 networks:
   mainnet:
     current:
@@ -346,7 +346,7 @@ networks:
       version: "0.11.0"
       since: 2026-12-15
     svs-on-current:
-      count: 12
+      count: 13
       of: 14
     minimum: "0.8"
     next:
@@ -510,7 +510,7 @@ networks:
             url: "https://sequencer-8.sv-1.dev.global.canton.network.proofgroup.xyz"
             role: legacy
       - name: "SV-Nodeops-Limited"
-        version: "0.10.6"
+        version: "0.11.0"
         scan: "https://scan.sv.dev.global.canton.network.sv-nodeops.com"
         sequencers:
           - serial: 9
