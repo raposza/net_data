@@ -31,7 +31,7 @@ document states.
 
 | Network | Current (scheduled) | SVs on it | Since | Minimum | Next | Due | Reported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DevNet | 0.11.0 | 10 / 14 | 2026-12-15 | 0.8 | 0.11.1 | 2027-01-11 | 0.11.0 |
+| DevNet | 0.11.0 | 12 / 14 | 2026-12-15 | 0.8 | 0.11.1 | 2027-01-11 | 0.11.0 |
 | TestNet | 0.10.6 | 13 / 13 | 2026-12-10 | 0.8 | 0.11.0 | 2027-01-11 | 0.10.6 |
 | MainNet | 0.10.6 | 13 / 13 | 2026-12-15 | 0.8 | 0.11.0 | 2027-01-18 | 0.10.6 |
 
@@ -46,13 +46,13 @@ legacy, and one above it successor.
 
 ### DevNet
 
-14 nodes, serial 9: 10 on 0.11.0, 4 on 0.10.6.
+14 nodes, serial 9: 12 on 0.11.0, 2 on 0.10.6.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
 | C7-Technology-Services-Limited | 0.11.0 | scan.sv-1.dev.global.canton.network.c7.digital | 9: sequencer-9.sv-1.dev.global.canton.network.c7.digital<br>8: sequencer-8.sv-1.dev.global.canton.network.c7.digital *(legacy)*<br>7: sequencer-7.sv-1.dev.global.canton.network.c7.digital *(legacy)* |
-| Cumberland-1 | 0.10.6 | scan.sv-1.dev.global.canton.network.cumberland.io | 9: sequencer-9.sv-1.dev.global.canton.network.cumberland.io<br>8: sequencer-8.sv-1.dev.global.canton.network.cumberland.io *(legacy)*<br>7: sequencer-7.sv-1.dev.global.canton.network.cumberland.io *(legacy)* |
-| Cumberland-2 | 0.10.6 | scan.sv-2.dev.global.canton.network.cumberland.io | 9: sequencer-9.sv-2.dev.global.canton.network.cumberland.io<br>8: sequencer-8.sv-2.dev.global.canton.network.cumberland.io *(legacy)*<br>7: sequencer-7.sv-2.dev.global.canton.network.cumberland.io *(legacy)* |
+| Cumberland-1 | 0.11.0 | scan.sv-1.dev.global.canton.network.cumberland.io | 9: sequencer-9.sv-1.dev.global.canton.network.cumberland.io<br>8: sequencer-8.sv-1.dev.global.canton.network.cumberland.io *(legacy)*<br>7: sequencer-7.sv-1.dev.global.canton.network.cumberland.io *(legacy)* |
+| Cumberland-2 | 0.11.0 | scan.sv-2.dev.global.canton.network.cumberland.io | 9: sequencer-9.sv-2.dev.global.canton.network.cumberland.io<br>8: sequencer-8.sv-2.dev.global.canton.network.cumberland.io *(legacy)*<br>7: sequencer-7.sv-2.dev.global.canton.network.cumberland.io *(legacy)* |
 | DA-Helm-Test-Node | 0.11.0 | scan.sv.dev.global.canton.network.digitalasset.com | 9: sequencer-9.sv.dev.global.canton.network.digitalasset.com<br>8: sequencer-8.sv.dev.global.canton.network.digitalasset.com *(legacy)*<br>7: sequencer-7.sv.dev.global.canton.network.digitalasset.com *(legacy)* |
 | Digital-Asset-1 | 0.11.0 | scan.sv-1.dev.global.canton.network.digitalasset.com | 9: sequencer-9.sv-1.dev.global.canton.network.digitalasset.com<br>8: sequencer-8.sv-1.dev.global.canton.network.digitalasset.com *(legacy)*<br>7: sequencer-7.sv-1.dev.global.canton.network.digitalasset.com *(legacy)* |
 | Digital-Asset-2 | 0.11.0 | scan.sv-2.dev.global.canton.network.digitalasset.com | 9: sequencer-9.sv-2.dev.global.canton.network.digitalasset.com<br>8: sequencer-8.sv-2.dev.global.canton.network.digitalasset.com *(legacy)*<br>7: sequencer-7.sv-2.dev.global.canton.network.digitalasset.com *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-16T03:08:56Z.
+Values as of 2026-12-17T01:45:28Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
