@@ -1,4 +1,4 @@
-timestamp: 2026-12-18T10:25:07Z
+timestamp: 2026-12-18T14:06:54Z
 networks:
   mainnet:
     current:
@@ -402,9 +402,6 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv.dev.global.canton.network.digitalasset.com"
             role: legacy
-          - serial: 7
-            url: "https://sequencer-7.sv.dev.global.canton.network.digitalasset.com"
-            role: legacy
       - name: "Digital-Asset-1"
         version: "0.11.0"
         scan: "https://scan.sv-1.dev.global.canton.network.digitalasset.com"
@@ -415,9 +412,6 @@ networks:
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.digitalasset.com"
             role: legacy
-          - serial: 7
-            url: "https://sequencer-7.sv-1.dev.global.canton.network.digitalasset.com"
-            role: legacy
       - name: "Digital-Asset-2"
         version: "0.11.0"
         scan: "https://scan.sv-2.dev.global.canton.network.digitalasset.com"
@@ -427,9 +421,6 @@ networks:
             role: null
           - serial: 8
             url: "https://sequencer-8.sv-2.dev.global.canton.network.digitalasset.com"
-            role: legacy
-          - serial: 7
-            url: "https://sequencer-7.sv-2.dev.global.canton.network.digitalasset.com"
             role: legacy
       - name: "Five-North-1"
         version: "0.11.0"
