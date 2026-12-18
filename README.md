@@ -63,7 +63,7 @@ legacy, and one above it successor.
 | Orb-1-LP-1 | 0.11.0 | scan.sv-1.dev.global.canton.network.orb1lp.mpch.io | 9: sequencer-9.sv-1.dev.global.canton.network.orb1lp.mpch.io<br>8: sequencer-8.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)*<br>7: sequencer-7.sv-1.dev.global.canton.network.orb1lp.mpch.io *(legacy)* |
 | Proof-Group-1 | 0.11.0 | scan.sv-1.dev.global.canton.network.proofgroup.xyz | 9: sequencer-9.sv-1.dev.global.canton.network.proofgroup.xyz<br>8: sequencer-8.sv-1.dev.global.canton.network.proofgroup.xyz *(legacy)* |
 | SV-Nodeops-Limited | 0.11.0 | scan.sv.dev.global.canton.network.sv-nodeops.com | 9: sequencer-9.sv.dev.global.canton.network.sv-nodeops.com<br>8: sequencer-8.sv.dev.global.canton.network.sv-nodeops.com *(legacy)*<br>7: sequencer-7.sv.dev.global.canton.network.sv-nodeops.com *(legacy)* |
-| Tradeweb-Markets-1 | 0.11.0 | scan.sv-1.dev.global.canton.network.tradeweb.com | 9: sequencer-9.sv-1.dev.global.canton.network.tradeweb.com<br>8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com *(legacy)*<br>7: sequencer-7.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
+| Tradeweb-Markets-1 | 0.11.0 | scan.sv-1.dev.global.canton.network.tradeweb.com | 9: sequencer-9.sv-1.dev.global.canton.network.tradeweb.com<br>8: sequencer-8.sv-1.dev.global.canton.network.tradeweb.com *(legacy)* |
 
 ### TestNet
 
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-18T14:58:16Z.
+Values as of 2026-12-18T16:29:05Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.

@@ -1,4 +1,4 @@
-timestamp: 2026-12-18T14:58:16Z
+timestamp: 2026-12-18T16:29:05Z
 networks:
   mainnet:
     current:
@@ -555,8 +555,5 @@ networks:
             role: null
           - serial: 8
             url: "https://sequencer-8.sv-1.dev.global.canton.network.tradeweb.com"
-            role: legacy
-          - serial: 7
-            url: "https://sequencer-7.sv-1.dev.global.canton.network.tradeweb.com"
             role: legacy
 splice-latest: "0.11.0"
