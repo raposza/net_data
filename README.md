@@ -71,7 +71,7 @@ legacy, and one above it successor.
 
 | Super Validator | Version | Scan | Sequencers |
 | --- | --- | --- | --- |
-| C7-Technology-Services-Limited | 0.10.6 | scan.sv-1.test.global.canton.network.c7.digital | 6: sequencer-6.sv-1.test.global.canton.network.c7.digital<br>5: sequencer-5.sv-1.test.global.canton.network.c7.digital *(legacy)*<br>4: sequencer-4.sv-1.test.global.canton.network.c7.digital *(legacy)* |
+| C7-Technology-Services-Limited | 0.10.6 | scan.sv-1.test.global.canton.network.c7.digital | 6: sequencer-6.sv-1.test.global.canton.network.c7.digital<br>5: sequencer-5.sv-1.test.global.canton.network.c7.digital *(legacy)* |
 | Cumberland-1 | 0.10.6 | scan.sv-1.test.global.canton.network.cumberland.io | 6: sequencer-6.sv-1.test.global.canton.network.cumberland.io<br>5: sequencer-5.sv-1.test.global.canton.network.cumberland.io *(legacy)*<br>4: sequencer-4.sv-1.test.global.canton.network.cumberland.io *(legacy)* |
 | Cumberland-2 | 0.10.6 | scan.sv-2.test.global.canton.network.cumberland.io | 6: sequencer-6.sv-2.test.global.canton.network.cumberland.io<br>5: sequencer-5.sv-2.test.global.canton.network.cumberland.io *(legacy)*<br>4: sequencer-4.sv-2.test.global.canton.network.cumberland.io *(legacy)* |
 | Digital-Asset-1 | 0.10.6 | scan.sv-1.test.global.canton.network.digitalasset.com | 6: sequencer-6.sv-1.test.global.canton.network.digitalasset.com<br>5: sequencer-5.sv-1.test.global.canton.network.digitalasset.com *(legacy)*<br>4: sequencer-4.sv-1.test.global.canton.network.digitalasset.com *(legacy)* |
@@ -129,7 +129,7 @@ legacy, and one above it successor.
 
 ---
 
-Values as of 2026-12-28T11:33:37Z.
+Values as of 2026-12-28T11:56:21Z.
 A commit is made only when something shown here changes, so this is when a
 value last moved, not when the feed last checked. The `heartbeat` branch says
 the writer is alive.
